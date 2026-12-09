@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>불판집 | 오늘은 삼겹살</title>
+  <style>
+    :root { color-scheme: light; --ink: #28231f; --muted: #766b61; --cream: #fbf6ed; --red: #b9432d; --gold: #d8a34c; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: var(--cream); font-family: "Pretendard", "Noto Sans KR", Arial, sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; padding: 18px max(6vw, 24px); background: #fffaf2; }
+    .brand { font-size: 1.3rem; font-weight: 900; letter-spacing: -.06em; }
+    .brand span { color: var(--red); }
+    .topbar nav { display: flex; gap: 24px; font-size: .9rem; font-weight: 700; }
+    .hero { min-height: 510px; display: grid; place-items: center; text-align: center; padding: 70px 24px; color: white; background: linear-gradient(0deg, rgba(22,16,12,.75), rgba(22,16,12,.25)), radial-gradient(ellipse at 50% 75%, #a7472d 0, #57291d 42%, #281b17 100%); }
+    .hero-inner { max-width: 720px; }
+    .eyebrow { color: #f4c56d; font-weight: 800; letter-spacing: .18em; font-size: .82rem; }
+    h1 { margin: 16px 0; font-size: clamp(2.7rem, 8vw, 5rem); line-height: 1.12; letter-spacing: -.07em; }
+    .hero p { margin: 0 auto 28px; color: #f6e9d9; font-size: 1.08rem; line-height: 1.8; }
+    .button { display: inline-block; padding: 14px 24px; border-radius: 999px; background: var(--gold); color: #241b14; font-weight: 900; }
+    section { padding: 76px 24px; }
+    .wrap { width: min(100%, 980px); margin: auto; }
+    .section-title { margin: 0 0 12px; font-size: 2rem; letter-spacing: -.06em; }
+    .section-lead { margin: 0 0 30px; color: var(--muted); }
+    .menu { background: #fffaf2; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { padding: 24px; border: 1px solid #eee2d2; border-radius: 16px; background: white; }
+    .card .icon { font-size: 1.8rem; }
+    .card h3 { margin: 12px 0 6px; font-size: 1.15rem; }
+    .card p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .price { margin-top: 18px; color: var(--red); font-weight: 900; }
+    .info { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .info-box { padding: 26px; border-radius: 16px; background: #f1e6d6; }
+    .info-box h3 { margin: 0 0 14px; }
+    .info-box p { margin: 8px 0; color: #594f46; line-height: 1.7; }
+    footer { padding: 24px; text-align: center; color: #d8cabb; background: #28231f; font-size: .85rem; }
+    @media (max-width: 640px) { .topbar nav { gap: 12px; font-size: .8rem; } .hero { min-height: 440px; } .cards, .info { grid-template-columns: 1fr; } section { padding: 58px 20px; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home">불판<span>집</span></a>
+    <nav aria-label="주요 메뉴"><a href="#menu">메뉴</a><a href="#visit">찾아오시는 길</a></nav>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">매일 좋은 고기, 제대로 달군 불판</div>
+        <h1>오늘은<br>삼겹살 어때요?</h1>
+        <p>두툼한 국내산 삼겹살과 정겨운 한 상.<br>불판집에서 맛있게 구워 드세요.</p>
+        <a class="button" href="#menu">메뉴 보러가기</a>
+      </div>
+    </section>
+    <section class="menu" id="menu">
+      <div class="wrap">
+        <h2 class="section-title">불판집 인기 메뉴</h2>
+        <p class="section-lead">좋은 고기는 소금만 살짝 찍어도 맛있습니다.</p>
+        <div class="cards">
+          <article class="card"><div class="icon">🥩</div><h3>생삼겹살</h3><p>도톰하고 고소한 국내산 삼겹살</p><div class="price">15,000원 / 180g</div></article>
+          <article class="card"><div class="icon">🔥</div><h3>매콤 양념구이</h3><p>불향 가득, 입맛 당기는 매콤함</p><div class="price">16,000원 / 180g</div></article>
+          <article class="card"><div class="icon">🍲</div><h3>된장찌개</h3><p>구수하게 끓여낸 집밥 같은 찌개</p><div class="price">7,000원</div></article>
+        </div>
+      </div>
+    </section>
+    <section id="visit">
+      <div class="wrap">
+        <h2 class="section-title">편하게 들러주세요</h2>
+        <p class="section-lead">따뜻한 불판과 맛있는 한 상을 준비해둘게요.</p>
+        <div class="info">
+          <div class="info-box"><h3>📍 오시는 길</h3><p>서울시 마포구 고기길 12<br>불판집 1층</p><p>마포역 2번 출구에서 도보 5분</p></div>
+          <div class="info-box"><h3>🕒 영업시간</h3><p>매일 11:30 – 22:00<br>주문 마감 21:00</p><p>예약 문의 02-1234-5678</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>불판집 · 맛있는 하루 되세요 :)</footer>
+</body>
+</html>
